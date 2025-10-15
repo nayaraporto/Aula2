@@ -22,10 +22,11 @@ public class Inteiros {
 		for (int num : numeros) {
 		soma += num;
 		}
-		System.out.println("\nNúmeros digitados:" + numeros);
+		System.out.println("Números digitados:" + numeros);
 		System.out.println("Soma dos numeros:" + soma);
 		ler.close();
 		}
 		}
+
 
 		
